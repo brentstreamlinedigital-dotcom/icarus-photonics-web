@@ -1,0 +1,14 @@
+.DS_Store
+Library/
+hts-cache/
+hts-log.txt
+*.bak
+*.pre-*-bak
+icarus/site/**/bin/
+icarus/site/**/obj/
+icarus/site/**/umbraco/Data/
+icarus/site/**/umbraco/Logs/
+icarus/site/**/umbraco/mediacache/
+icarus/site/publish/
+node_modules/
+.env

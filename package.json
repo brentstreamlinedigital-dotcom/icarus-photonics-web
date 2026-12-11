@@ -1,0 +1,23 @@
+{
+  "name": "icarus-photonics-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Icarus Photonics React 18 + Tailwind + WebGL Headless Frontend with Umbraco 18 CMS Integration",
+  "scripts": {
+    "sync:wwwroot": "node scripts/sync-wwwroot.js",
+    "build:wwwroot": "node scripts/sync-wwwroot.js",
+    "deploy:vercel": "npx vercel --prod --yes icarus-photonics-web-dpfx.bolt.host",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.1"
+  }
+}
