@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Block Umbraco backoffice and internal API endpoints from search indexing
+Disallow: /umbraco/
+Disallow: /umbraco/delivery/api/
+
+Sitemap: https://www.icarusphotonics.co.za/sitemap.xml
